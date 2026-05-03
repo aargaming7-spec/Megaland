@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Megaland Artha Sentosa – Logistik & Pengangkutan Material</title>
+
+  <!-- Google Fonts: Playfair Display (heading) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-icon">▲</span>
+        <span class="logo-text">Megaland<span class="logo-accent"> Artha Sentosa</span></span>
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Menu navigasi -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home"    class="nav-link">Beranda</a>
+        <a href="#about"   class="nav-link">Tentang Kami</a>
+        <a href="#services" class="nav-link">Layanan</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#partners" class="nav-link">Mitra</a>
+        <a href="#contact" class="nav-link nav-cta">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+  <!-- /NAVBAR -->
+
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <!-- Dekorasi latar -->
+    <div class="hero-bg-grid"></div>
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+
+    <div class="container hero-content">
+      <p class="hero-eyebrow reveal">Logistik & Pengangkutan Material Konstruksi</p>
+      <h1 class="hero-title reveal">
+        Distribusi Tepat Waktu,<br />
+        <span class="text-accent">Proyek Lancar.</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Megaland Artha Sentosa hadir sebagai mitra logistik material bangunan yang
+        andal, profesional, dan berorientasi pada kepuasan mitra kerja.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#services" class="btn btn-primary">Lihat Layanan</a>
+        <a href="#contact"  class="btn btn-outline">Konsultasi Gratis</a>
+      </div>
+
+      <!-- Statistik singkat -->
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-num" data-target="120">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Proyek Selesai</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="35">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Mitra Aktif</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="8">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Tahun Pengalaman</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /HERO -->
+
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <!-- Visual kiri -->
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <!-- Ilustrasi SVG sederhana truk/konstruksi -->
+            <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="300" rx="16" fill="#EBF3FF"/>
+              <!-- Bangunan -->
+              <rect x="240" y="80" width="100" height="160" rx="4" fill="#1A56DB" opacity=".15"/>
+              <rect x="255" y="95" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="285" y="95" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="315" y="95" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="255" y="135" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="285" y="135" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="315" y="135" width="20" height="25" rx="2" fill="#1A56DB" opacity=".4"/>
+              <rect x="270" y="185" width="30" height="55" rx="2" fill="#1A56DB" opacity=".5"/>
+              <!-- Truk -->
+              <rect x="40" y="170" width="160" height="70" rx="8" fill="#1A56DB"/>
+              <rect x="160" y="150" width="60" height="90" rx="6" fill="#1557C0"/>
+              <circle cx="75"  cy="248" r="22" fill="#0F3D91"/>
+              <circle cx="75"  cy="248" r="12" fill="#EBF3FF"/>
+              <circle cx="175" cy="248" r="22" fill="#0F3D91"/>
+              <circle cx="175" cy="248" r="12" fill="#EBF3FF"/>
+              <!-- Material di bak -->
+              <rect x="48" y="178" width="104" height="12" rx="3" fill="#3B82F6" opacity=".7"/>
+              <rect x="48" y="194" width="104" height="12" rx="3" fill="#3B82F6" opacity=".5"/>
+              <!-- Jalan -->
+              <rect x="0" y="260" width="400" height="40" fill="#CBD5E1" opacity=".5"/>
+              <rect x="140" y="277" width="40" height="6" rx="3" fill="white" opacity=".7"/>
+            </svg>
+          </div>
+          <!-- Badge floating -->
+          <div class="about-badge">
+            <span class="badge-icon">✓</span>
+            <div>
+              <strong>Bersertifikat</strong>
+              <span>Layanan Terverifikasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teks kanan -->
+      <div class="about-text reveal">
+        <p class="section-eyebrow">Tentang Kami</p>
+        <h2 class="section-title">
+          Mitra Logistik Material<br />yang Dapat Diandalkan
+        </h2>
+        <p class="about-body">
+          <strong>Megaland Artha Sentosa</strong> merupakan perusahaan yang bergerak di bidang
+          pengangkutan material dan logistik bahan bangunan untuk mendukung berbagai proyek
+          konstruksi. Kami hadir sebagai respons terhadap kebutuhan industri konstruksi yang
+          semakin berkembang, khususnya dalam hal distribusi material yang efisien, tepat waktu,
+          dan dapat diandalkan.
+        </p>
+        <p class="about-body">
+          Dengan mengedepankan kualitas layanan, ketepatan distribusi, serta hubungan kerja sama
+          yang berkelanjutan, kami terus meningkatkan kapabilitas dan kontribusi dalam mendukung
+          kelancaran proyek konstruksi di seluruh Indonesia.
+        </p>
+
+        <!-- Nilai perusahaan -->
+        <div class="about-values">
+          <div class="value-item">
+            <span class="value-icon">⏱</span>
+            <div>
+              <strong>Tepat Waktu</strong>
+              <p>Pengiriman sesuai jadwal yang disepakati.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🛡</span>
+            <div>
+              <strong>Terpercaya</strong>
+              <p>Rekam jejak kerjasama yang konsisten & transparan.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🤝</span>
+            <div>
+              <strong>Berorientasi Mitra</strong>
+              <p>Kepuasan mitra kerja adalah prioritas utama kami.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /ABOUT -->
+
+
+  <!-- ===================== LAYANAN ===================== -->
+  <section class="services section-pad bg-light" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Layanan Kami</p>
+        <h2 class="section-title">Solusi Logistik Material<br />Konstruksi Lengkap</h2>
+        <p class="section-sub">
+          Kami menyediakan layanan end-to-end dari pengangkutan hingga pengelolaan distribusi
+          material bangunan untuk mendukung proyek Anda.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Kartu layanan 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><path d="M8 32h32M8 32l4-14h24l4 14" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="36" r="4" stroke="#1A56DB" stroke-width="2.5"/><circle cx="32" cy="36" r="4" stroke="#1A56DB" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Pengangkutan Material</h3>
+          <p>Armada kendaraan kami siap mengangkut berbagai jenis material bangunan – pasir, batu, semen, baja, dan lainnya – ke lokasi proyek Anda.</p>
+        </div>
+
+        <!-- Kartu layanan 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><path d="M24 10v28M10 24h28" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round"/><rect x="14" y="14" width="20" height="20" rx="4" stroke="#1A56DB" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Manajemen Logistik</h3>
+          <p>Perencanaan dan pengelolaan alur distribusi material yang sistematis, memastikan ketersediaan material sesuai kebutuhan proyek.</p>
+        </div>
+
+        <!-- Kartu layanan 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><path d="M12 36V20l12-8 12 8v16" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="26" width="10" height="10" rx="1" stroke="#1A56DB" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Distribusi Proyek Konstruksi</h3>
+          <p>Layanan distribusi terintegrasi untuk proyek skala besar – dari perumahan, gedung komersial, hingga infrastruktur publik.</p>
+        </div>
+
+        <!-- Kartu layanan 4 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><path d="M16 32l6-6 4 4 6-8" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="10" width="28" height="28" rx="4" stroke="#1A56DB" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Monitoring & Pelaporan</h3>
+          <p>Laporan distribusi real-time dan transparan, sehingga Anda selalu tahu status pengiriman material proyek kapan saja.</p>
+        </div>
+
+        <!-- Kartu layanan 5 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><circle cx="24" cy="22" r="8" stroke="#1A56DB" stroke-width="2.5"/><path d="M12 38c0-6.627 5.373-10 12-10s12 3.373 12 10" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Konsultasi Kebutuhan Material</h3>
+          <p>Tim kami siap memberikan saran terbaik mengenai kebutuhan material dan strategi pengiriman paling efisien untuk proyek Anda.</p>
+        </div>
+
+        <!-- Kartu layanan 6 -->
+        <div class="service-card reveal">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#EBF3FF"/><path d="M10 38l8-8 8 4 12-16" stroke="#1A56DB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="14" r="4" fill="#1A56DB" opacity=".3"/></svg>
+          </div>
+          <h3>Kerjasama Jangka Panjang</h3>
+          <p>Kami membuka peluang kemitraan berkelanjutan dengan kontraktor, developer, dan pemilik proyek untuk pertumbuhan bersama.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /LAYANAN -->
+
+
+  <!-- ===================== PROYEK ===================== -->
+  <section class="projects section-pad" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Portofolio Proyek</p>
+        <h2 class="section-title">Proyek yang Telah<br />Kami Tangani</h2>
+        <p class="section-sub">
+          Rekam jejak kami mencerminkan komitmen terhadap ketepatan, kualitas, dan kepercayaan
+          dari berbagai mitra konstruksi.
+        </p>
+      </div>
+
+      <!-- Filter tab -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="perumahan">Perumahan</button>
+        <button class="filter-btn" data-filter="komersial">Komersial</button>
+        <button class="filter-btn" data-filter="infrastruktur">Infrastruktur</button>
+      </div>
+
+      <!-- Grid proyek -->
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card reveal" data-category="perumahan">
+          <div class="project-img" style="background: linear-gradient(135deg,#1A56DB22,#1A56DB55)">
+            <span class="project-icon">🏘️</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Perumahan</span>
+            <h3>Cluster Griya Asri – Bandung</h3>
+            <p>Pengiriman 2.400 ton material (pasir, batu, bata) untuk pembangunan 80 unit rumah tapak di kawasan Bandung Timur.</p>
+            <div class="project-meta">
+              <span>📦 2.400 ton</span>
+              <span>⏱ 6 bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="komersial">
+          <div class="project-img" style="background: linear-gradient(135deg,#06459922,#06459955)">
+            <span class="project-icon">🏢</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Komersial</span>
+            <h3>Gedung Perkantoran Sentraland – Jakarta</h3>
+            <p>Distribusi material struktural baja dan beton untuk gedung 12 lantai. Pengiriman terkoordinasi di tengah kepadatan kota.</p>
+            <div class="project-meta">
+              <span>📦 5.100 ton</span>
+              <span>⏱ 10 bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="infrastruktur">
+          <div class="project-img" style="background: linear-gradient(135deg,#0F3D9122,#0F3D9155)">
+            <span class="project-icon">🛣️</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Infrastruktur</span>
+            <h3>Jalan Tol Segmen Ciawi–Sukabumi</h3>
+            <p>Penyediaan dan pengangkutan material agregat untuk pengerjaan badan jalan sepanjang 14 km pada proyek tol nasional.</p>
+            <div class="project-meta">
+              <span>📦 12.000 ton</span>
+              <span>⏱ 14 bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="perumahan">
+          <div class="project-img" style="background: linear-gradient(135deg,#1A56DB22,#3B82F655)">
+            <span class="project-icon">🏠</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Perumahan</span>
+            <h3>Perumahan Subsidi Cimahi Barat</h3>
+            <p>Pengangkutan material untuk 200 unit rumah bersubsidi – mendukung program perumahan rakyat pemerintah daerah.</p>
+            <div class="project-meta">
+              <span>📦 3.800 ton</span>
+              <span>⏱ 8 bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="komersial">
+          <div class="project-img" style="background: linear-gradient(135deg,#06459922,#1A56DB44)">
+            <span class="project-icon">🏪</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Komersial</span>
+            <h3>Pusat Perbelanjaan Galeria Mall – Bekasi</h3>
+            <p>Logistik material eksterior dan interior untuk renovasi besar pusat perbelanjaan 3 lantai, termasuk material finishing.</p>
+            <div class="project-meta">
+              <span>📦 1.900 ton</span>
+              <span>⏱ 5 bulan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="infrastruktur">
+          <div class="project-img" style="background: linear-gradient(135deg,#0F3D9122,#1557C044)">
+            <span class="project-icon">🌉</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Infrastruktur</span>
+            <h3>Jembatan Kali Citarum – Karawang</h3>
+            <p>Distribusi material baja tulangan dan beton precast untuk pembangunan jembatan sepanjang 120 meter.</p>
+            <div class="project-meta">
+              <span>📦 4.600 ton</span>
+              <span>⏱ 9 bulan</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- /PROYEK -->
+
+
+  <!-- ===================== MITRA ===================== -->
+  <section class="partners section-pad bg-light" id="partners">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Track Record Kerjasama</p>
+        <h2 class="section-title">Dipercaya oleh Berbagai<br />Mitra Konstruksi</h2>
+        <p class="section-sub">
+          Hubungan kerjasama yang kami bangun bukan sekadar kontrak, melainkan kemitraan
+          jangka panjang yang saling menguntungkan.
+        </p>
+      </div>
+
+      <!-- Logo mitra (placeholder dengan nama) -->
+      <div class="partners-ticker reveal">
+        <div class="ticker-track">
+          <div class="partner-logo">PT Wijaya Karya</div>
+          <div class="partner-logo">CV Bangun Nusantara</div>
+          <div class="partner-logo">PT Adhi Karya</div>
+          <div class="partner-logo">Developer Griya Indah</div>
+          <div class="partner-logo">PT PP (Pembangunan Perumahan)</div>
+          <div class="partner-logo">CV Mitra Konstruksi</div>
+          <div class="partner-logo">PT Totalindo</div>
+          <div class="partner-logo">Dinas PU Jawa Barat</div>
+          <!-- Duplikat untuk efek loop -->
+          <div class="partner-logo">PT Wijaya Karya</div>
+          <div class="partner-logo">CV Bangun Nusantara</div>
+          <div class="partner-logo">PT Adhi Karya</div>
+          <div class="partner-logo">Developer Griya Indah</div>
+          <div class="partner-logo">PT PP (Pembangunan Perumahan)</div>
+          <div class="partner-logo">CV Mitra Konstruksi</div>
+          <div class="partner-logo">PT Totalindo</div>
+          <div class="partner-logo">Dinas PU Jawa Barat</div>
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Megaland selalu mengirim material tepat waktu bahkan saat jadwal padat. Mereka benar-benar memahami kebutuhan lapangan konstruksi."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">BP</div>
+            <div>
+              <strong>Budi Prasetyo</strong>
+              <span>Project Manager – CV Bangun Nusantara</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Profesional, responsif, dan transparan dalam pelaporan. Kami sudah bermitra selama 3 tahun dan tidak ada keluhan berarti."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RA</div>
+            <div>
+              <strong>Rini Agustina</strong>
+              <span>Procurement Head – Developer Griya Indah</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★☆</div>
+          <p>"Koordinasi logistik mereka sangat baik. Material baja untuk proyek jembatan kami tiba sesuai fase pekerjaan tanpa ada keterlambatan."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">HS</div>
+            <div>
+              <strong>Hendra Surya</strong>
+              <span>Site Engineer – Dinas PU Jawa Barat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /MITRA -->
+
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner">
+    <div class="cta-blob"></div>
+    <div class="container cta-inner reveal">
+      <h2>Siap Memulai Proyek Bersama Kami?</h2>
+      <p>Konsultasikan kebutuhan logistik material proyek Anda. Tim kami siap memberikan solusi terbaik.</p>
+      <a href="#contact" class="btn btn-white">Hubungi Kami Sekarang →</a>
+    </div>
+  </section>
+  <!-- /CTA BANNER -->
+
+
+  <!-- ===================== KONTAK ===================== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container contact-grid">
+
+      <!-- Info kontak -->
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Hubungi Kami</p>
+        <h2 class="section-title">Mari Berkolaborasi</h2>
+        <p>Isi formulir di samping atau hubungi kami langsung. Kami akan merespons dalam 1×24 jam pada hari kerja.</p>
+
+        <div class="info-list">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Alamat</strong>
+              <span>Jl. Industri No. 45, Bandung, Jawa Barat 40xxx</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Telepon</strong>
+              <span>+62 22 1234 5678</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <span>info@megalandartha.co.id</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">⏰</span>
+            <div>
+              <strong>Jam Operasional</strong>
+              <span>Senin – Jumat, 08.00 – 17.00 WIB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form kontak -->
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nama Lengkap *</label>
+              <input type="text" id="name" name="name" placeholder="Contoh: Budi Santoso" required />
+              <span class="error-msg" id="name-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="company">Perusahaan</label>
+              <input type="text" id="company" name="company" placeholder="Nama perusahaan Anda" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="email@perusahaan.com" required />
+              <span class="error-msg" id="email-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Nomor HP</label>
+              <input type="tel" id="phone" name="phone" placeholder="08xx xxxx xxxx" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Layanan yang Dibutuhkan</label>
+            <select id="service" name="service">
+              <option value="">-- Pilih Layanan --</option>
+              <option value="pengangkutan">Pengangkutan Material</option>
+              <option value="logistik">Manajemen Logistik</option>
+              <option value="distribusi">Distribusi Proyek</option>
+              <option value="konsultasi">Konsultasi Kebutuhan</option>
+              <option value="kemitraan">Kerjasama Jangka Panjang</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Ceritakan kebutuhan proyek Anda..." required></textarea>
+            <span class="error-msg" id="msg-err"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span id="btn-text">Kirim Pesan</span>
+          </button>
+
+          <!-- Notifikasi sukses -->
+          <div class="form-success" id="form-success" hidden>
+            ✅ Pesan berhasil dikirim! Kami akan segera menghubungi Anda.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- /KONTAK -->
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">▲</span>
+          <span class="logo-text">Megaland<span class="logo-accent"> Artha Sentosa</span></span>
+        </a>
+        <p>Mitra logistik material konstruksi yang profesional, tepat waktu, dan terpercaya.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#services">Layanan</a>
+        <a href="#projects">Proyek</a>
+        <a href="#partners">Mitra</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="footer-links">
+        <h4>Layanan</h4>
+        <a href="#services">Pengangkutan Material</a>
+        <a href="#services">Manajemen Logistik</a>
+        <a href="#services">Distribusi Proyek</a>
+        <a href="#services">Konsultasi Material</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Kontak</h4>
+        <p>📍 Jl. Industri No. 45, Bandung</p>
+        <p>📞 +62 22 1234 5678</p>
+        <p>📧 info@megalandartha.co.id</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Megaland Artha Sentosa. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+  <!-- /FOOTER -->
+
+
+  <!-- Tombol scroll-to-top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Kembali ke atas">↑</button>
+
+  <!-- JavaScript utama -->
+  <script src="script.js"></script>
+</body>
+</html>
